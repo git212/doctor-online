@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Bharat Online Shop</title>
+    <title>Bharat Online Shop1</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -81,7 +81,7 @@
 <body>
 
 <header>
-    <h1>BHARAT ONLINE SHOP</h1>
+    <h1>BHARAT ONLINE SHOP1</h1>
     <p>Your One-Stop Shopping Destination</p>
     <input class="search" type="text" id="search"
            placeholder="Search products..." onkeyup="searchProducts()">
